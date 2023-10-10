@@ -1,14 +1,6 @@
 ## Casos de uso
 ![landtracker_casosdeuso](https://github.com/lpiergiacomi/land-tracker-doc/assets/28905213/5db7cae2-b058-4628-83b7-0de7f9e5c1bc)
 
-### Visualización de lotes en mapa
-* El usuario ingresa al mapa de lotes.
-* El sistema le mostrará los lotes en un mapa 3D, con un color indicando su estado.
-
-### Visualización de detalle de lote
-* El usuario selecciona un lote en el mapa para ver su detalle.
-* El sistema le mostrará la información relevante del lote seleccionado.
-
 ### Filtro de lotes en mapa
 * El usuario selecciona un filtro por estado y/o por texto y seleccionará la opción de "Buscar".
 * El sistema le mostrará los lotes en el mapa 3D en base al criterio seleccionado.
