@@ -10,7 +10,16 @@
 * El usuario selecciona un lote en el mapa para ver su detalle.
 * El sistema le mostrará la información relevante del lote seleccionado.
 
+***
 
+## Visualización de lotes
+### Visualización de lotes en mapa
+* El usuario ingresa al mapa de lotes.
+* El sistema le mostrará los lotes en un mapa 3D, con un color indicando su estado.
+
+### Visualización de detalle de lote
+* El usuario selecciona un lote en el mapa para ver su detalle.
+* El sistema le mostrará la información relevante del lote seleccionado.
 ***
 
 
