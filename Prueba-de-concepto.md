@@ -14,7 +14,7 @@
 
 
 ## Diagrama de arquitectura
-![diagrama-arquitectura](https://github.com/lpiergiacomi/land-tracker-doc/assets/28905213/5c1ccbfb-f9ab-4c01-bac9-04d7efbf1f65)
+![diagrama-arquitectura](https://github.com/lpiergiacomi/land-tracker-doc/assets/28905213/c6050256-1924-4d22-8d75-bd1f854289a3)
 
 ## PPT
 - [Enlace a PPT](https://docs.google.com/presentation/d/1Brq-4pJMcFBSpKp6LmzEhVFWfIcVJU1neD4Y77W72_0/edit?usp=sharing)
